@@ -13,6 +13,7 @@ An AI-powered Flutter application that helps students organize their academic li
 
 ## Table of Contents
 
+- [Screenshots](#screenshots)
 - [Problem Statement](#problem-statement)
 - [Solution](#solution)
 - [Features](#features)
@@ -31,6 +32,32 @@ An AI-powered Flutter application that helps students organize their academic li
 - [License](#license)
 - [Support](#support)
 
+---
+
+## Screenshots
+
+<table>
+  <tr>
+    <td align="center">
+      <img width="350" alt="Dashboard" src="https://github.com/user-attachments/assets/68b7b36d-9912-4b6e-8dd6-23813fbb0513" /><br/>
+      <b>Dashboard</b>
+    </td>
+    <td align="center">
+      <img width="350" alt="Study Planner" src="https://github.com/user-attachments/assets/dcbc2634-e6e4-4e93-a320-4f70977b7606" /><br/>
+      <b>Study Planner</b>
+    </td>
+  </tr>
+  <tr>
+    <td align="center">
+      <img width="350" alt="AI Assistant" src="https://github.com/user-attachments/assets/ec90b6e1-c73a-4d76-8ca8-d0289d24c46d" /><br/>
+      <b>AI Assistant</b>
+    </td>
+    <td align="center">
+      <img width="350" alt="Study Notes" src="https://github.com/user-attachments/assets/8eca9dc9-d8b2-4b57-a4ec-5eba42de61f5" /><br/>
+      <b>Study Notes</b>
+    </td>
+  </tr>
+</table>
 
 ---
 
