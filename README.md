@@ -306,7 +306,7 @@ flutter
 
 ### 1. Clone the repository
 ```bash
-git clone https://https://github.com/KashanMuhammad/StudyMate-AI
+git clone https://github.com/KashanMuhammad/StudyMate-AI
 cd studymate_ai
 ```
 
