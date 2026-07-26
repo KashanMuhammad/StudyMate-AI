@@ -7,7 +7,7 @@ An AI-powered Flutter application that helps students organize their academic li
 [![Groq API](https://img.shields.io/badge/Groq-AI-orange)](https://groq.com)
 [![License](https://img.shields.io/badge/License-Educational-lightgrey)](#license)
 
-**Live Demo:** [https://studymate-ai-4bcab.web.app/](https://studymate-ai-4bcab.web.app/)
+**Live Demo:** https://studymate-ai-4bcab.web.app
 
 ---
 
